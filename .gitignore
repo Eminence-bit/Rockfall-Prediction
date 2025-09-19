@@ -1,0 +1,117 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.r ry or a libra  Fondeed depey
+
+# pyenvg.ppython_confiult/
+irofile_defa IPython
+p
+
+#sntnb_checkpoi
+.ipyebooker Notytet/
+
+# Juper/
+targlder
+.pybui# PyBuild
+
+uild/s/_bdocation
+nt docume
+# Sphinxpy
+f:
+.scraScrapy stuf
+# e
+assets-cache/
+.webf:
+instanck stuf
+
+# Flasurnalte3-job.sqliite3
+dy
+db.sqlttings.pcal_seg
+lostuff:
+*.lo
+# Django pot
+ns
+*.mo
+*.ranslatio
+
+# Tche/
+cover/est_capytthesis/
+.cover
+.hypopy,cover
+*.xml
+*.nstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.e3-journal
+qlitlite3
+db.spy
+db.sqsettings.ocal_g
+luff:
+*.lo
+# Django stpot
+mo
+*.s
+*.ranslationover/
+
+# Tt_cache/
+c
+.pytesypothesis/y,cover
+.h
+*.p
+*.coverxml
