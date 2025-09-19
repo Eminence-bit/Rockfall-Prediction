@@ -554,4 +554,4 @@ class TimeSeriesRepository(BaseRepository):
                             "value": record.get_value(),
                             "field": record.get_field()
                         }
- 
+                        
